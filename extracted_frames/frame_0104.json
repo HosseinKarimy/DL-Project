@@ -1,0 +1,40 @@
+{
+  "version": "4.0.0-beta.7",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "Jerry",
+      "score": null,
+      "points": [
+        [
+          520.0,
+          400.0
+        ],
+        [
+          760.0,
+          400.0
+        ],
+        [
+          760.0,
+          611.0
+        ],
+        [
+          520.0,
+          611.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "frame_0104.jpg",
+  "imageData": null,
+  "imageHeight": 720,
+  "imageWidth": 1280
+}
